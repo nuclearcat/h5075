@@ -1,0 +1,185 @@
+/* H5075 Monitor — Modern Libadwaita Styling */
+
+.telemetry-card {
+  background-color: @card_bg_color;
+  border-radius: 16px;
+  border: 1px solid alpha(@borders, 0.72);
+  padding: 16px 18px;
+  box-shadow: 0 2px 10px alpha(black, 0.04);
+}
+
+.chart-card {
+  background-color: @card_bg_color;
+  border-radius: 18px;
+  border: 1px solid alpha(@borders, 0.75);
+  padding: 16px 18px 12px 18px;
+  box-shadow: 0 3px 14px alpha(black, 0.05);
+}
+
+.hero-label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  opacity: 0.62;
+}
+
+.hero-value {
+  font-size: 36px;
+  font-weight: 700;
+  font-feature-settings: "tnum";
+  letter-spacing: -0.02em;
+}
+
+.hero-unit {
+  font-size: 18px;
+  font-weight: 600;
+  opacity: 0.68;
+}
+
+.temp-accent {
+  color: #c84b11;
+}
+
+.humidity-accent {
+  color: #0c7c6d;
+}
+
+.sub-stat {
+  font-size: 12px;
+  font-feature-settings: "tnum";
+  opacity: 0.72;
+}
+
+.metric-title {
+  font-size: 11px;
+  font-weight: 600;
+  opacity: 0.58;
+}
+
+.metric-value {
+  font-size: 15px;
+  font-weight: 650;
+  font-feature-settings: "tnum";
+}
+
+.metric-value-mono {
+  font-size: 11px;
+  font-weight: 600;
+  font-family: monospace;
+}
+
+.status-pill {
+  border-radius: 999px;
+  padding: 4px 12px;
+  font-size: 12px;
+  font-weight: 650;
+  font-feature-settings: "tnum";
+}
+
+.status-live {
+  background-color: alpha(#1b9e77, 0.16);
+  color: #0d7a5b;
+}
+
+.status-syncing {
+  background-color: alpha(#e69f00, 0.18);
+  color: #a66a00;
+}
+
+.status-waiting {
+  background-color: alpha(@window_fg_color, 0.08);
+  color: alpha(@window_fg_color, 0.72);
+}
+
+.status-error {
+  background-color: alpha(#d63638, 0.16);
+  color: #b42318;
+}
+
+.badge-pill {
+  border-radius: 999px;
+  padding: 2px 9px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.badge-optimal {
+  background-color: alpha(#1b9e77, 0.15);
+  color: #0d7a5b;
+}
+
+.badge-warn {
+  background-color: alpha(#d97706, 0.16);
+  color: #b45309;
+}
+
+.badge-humid {
+  background-color: alpha(#0284c7, 0.15);
+  color: #0369a1;
+}
+
+.badge-cool {
+  background-color: alpha(#2563eb, 0.15);
+  color: #1d4ed8;
+}
+
+.badge-warm {
+  background-color: alpha(#c84b11, 0.15);
+  color: #a83c09;
+}
+
+.badge-danger {
+  background-color: alpha(#dc2626, 0.16);
+  color: #b91c1c;
+}
+
+.progress-strip {
+  background-color: alpha(@accent_bg_color, 0.09);
+  border-radius: 12px;
+  padding: 10px 14px;
+  border: 1px solid alpha(@accent_bg_color, 0.22);
+}
+
+.app-banner {
+  background-color: alpha(@accent_bg_color, 0.14);
+  border-bottom: 1px solid alpha(@accent_bg_color, 0.25);
+  padding: 7px 14px;
+  font-size: 12.5px;
+  font-weight: 600;
+}
+
+.empty-overlay-card {
+  background-color: alpha(@card_bg_color, 0.94);
+  border-radius: 16px;
+  border: 1px solid alpha(@borders, 0.8);
+  padding: 24px 28px;
+}
+
+.chart-title {
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.chart-subtitle {
+  font-size: 12px;
+  opacity: 0.68;
+  font-feature-settings: "tnum";
+}
+
+.range-btn {
+  padding-left: 10px;
+  padding-right: 10px;
+  min-height: 30px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.signal-bar-active {
+  background-color: #0c7c6d;
+  border-radius: 2px;
+}
+
+.signal-bar-inactive {
+  background-color: alpha(@window_fg_color, 0.16);
+  border-radius: 2px;
+}

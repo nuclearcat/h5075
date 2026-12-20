@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=H5075 Monitor
+GenericName=BLE Thermometer & Hygrometer
+Comment=Monitor Govee H5075 sensors in the system tray and plot timestamped history
+Exec=h5075-monitor
+Icon=io.github.h5075.Monitor
+Terminal=false
+Categories=Utility;Monitor;GTK;
+Keywords=Govee;H5075;Bluetooth;BLE;Temperature;Humidity;Sensor;
+StartupNotify=true
+StartupWMClass=io.github.h5075.Monitor

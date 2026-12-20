@@ -1,0 +1,27 @@
+# Rust / Cargo build outputs
+/target/
+
+# Debian packaging artifacts
+*.deb
+*.buildinfo
+*.changes
+*.ddeb
+
+# Editor, IDE & OS files
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Python caches, local sensor dumps & scratch files
+__pycache__/
+*.py[cod]
+*.apk
+*.apkm
+*.eml
+/h5075_*.csv
+/h5075_*.json
+/h5075_*.png
